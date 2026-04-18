@@ -1,0 +1,57 @@
+/* Estilo geral da página */
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f4f4f9;
+    color: #333;
+    transition: background-color 0.5s, color 0.5s; /* Transição suave */
+}
+
+.container {
+    text-align: center;
+}
+
+#timer {
+    font-size: 5rem;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #28a745;
+    color: white;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+.oculto {
+    display: none;
+}
+
+/* --- MÁGICA DA TELA PRETA (PAUSA) --- */
+body.modo-pausa {
+    background-color: #000000; /* Tela totalmente preta */
+    color: #888888; /* Texto cinza para não doer o olho */
+}
+
+body.modo-pausa button {
+    background-color: #444; /* Botões escuros */
+}
+
+body.modo-pausa #mensagem {
+    display: block; /* Mostra a mensagem de saúde */
+    margin-top: 20px;
+    font-size: 1.2rem;
+}

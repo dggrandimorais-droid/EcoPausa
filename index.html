@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoPausa - Saúde e Energia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>EcoPausa</h1>
+        <h2 id="status">Modo Foco</h2>
+        <div id="timer">25:00</div>
+        
+        <div class="botoes">
+            <button id="startBtn" onclick="iniciarPausar()">Iniciar</button>
+            <button id="resetBtn" onclick="resetar()">Resetar</button>
+        </div>
+
+        <p id="mensagem" class="oculto">
+            Hora de alongar e descansar a visão.<br>
+            <strong>A tela escureceu para economizar energia!</strong>
+        </p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
